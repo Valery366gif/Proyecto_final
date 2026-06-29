@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="529.92035mm"
+   height="412.05627mm"
+   viewBox="0 0 529.92035 412.05627"
+   version="1.1"
+   id="svg1"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.44097222"
+     inkscape:cx="395.71654"
+     inkscape:cy="561.25984"
+     inkscape:window-width="1366"
+     inkscape:window-height="697"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="529.92035"
+       height="412.05627"
+       id="page2"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <symbol
+       id="AigaSymbols.svg:Mail">
+      <title
+         id="title4">Mail</title>
+      <g
+         style="fill:none;stroke-width:4"
+         id="g7">
+        <path
+           d="m 10.5,55.1 h 51 V 17.5 h -51 z"
+           id="path4" />
+        <path
+           d="m 11,17.75 22,22.6 c 1.6,1.6 4.4,1.6 6,0.0125 L 61,17.75"
+           id="path5" />
+        <path
+           d="M 12,54 28.9,37"
+           id="path6" />
+        <path
+           d="M 60,54 43.1,37"
+           id="path7" />
+      </g>
+    </symbol>
+  </defs>
+  <g
+     inkscape:label="Capa 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-121.96864,-174.11247)">
+    <use
+       xlink:href="#AigaSymbols.svg:Mail"
+       style="fill:#000000;stroke:#0d3b75;stroke-opacity:1"
+       id="use1"
+       transform="matrix(9.6349157,0,0,9.9051983,40.071862,20.581909)" />
+  </g>
+</svg>
